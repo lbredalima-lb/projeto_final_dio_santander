@@ -1,4 +1,4 @@
-# Projeto_final_DIA_Santander
+# projeto_final_dio_santander_agente_especialiste_em_infosec
 
 1. A Especialização e o Motivo
 O foco foi transformar o agente genérico em um analista que avalia o contexto antes de sugerir correções.
